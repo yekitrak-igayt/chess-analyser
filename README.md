@@ -35,20 +35,4 @@ node test.cjs
 ```
 
 The tests use mocked browser APIs and HTTP responses. Test each actual browser before publishing.
-
-## Publishing
-
-Upload this project’s source files to GitHub. For stores, upload the matching ZIP from `builds/`, with `manifest.json` at the ZIP root.
-
-- Firefox: submit the Firefox ZIP to https://addons.mozilla.org/developers/ . The manifest declares website content and optional authentication information. Confirm the extension ID is unique before first submission.
-- Chrome: submit the Chromium ZIP to https://chrome.google.com/webstore/devconsole . Developer registration and review are required.
-- Edge: submit the Chromium ZIP to https://partner.microsoft.com/dashboard/microsoftedge/ .
-- Opera: submit the Chromium ZIP to https://addons.opera.com/developer/ after testing in Opera.
-- Safari: package and submit through Apple’s tools and App Store Connect. The Safari ZIP is web extension input, not a signed Safari app.
-- Brave and Vivaldi can generally use compatible Chrome Web Store extensions after publication.
-
-Store acceptance is subject to each store’s review. Include a support contact, screenshots, and an accurate privacy policy. `PRIVACY.md` is a starting point for the policy.
-
-## Verification status
-
 The manifests and offline API adapter tests have been checked. Live Chess.com/Lichess behavior and actual browser installation have not been verified in every browser.
