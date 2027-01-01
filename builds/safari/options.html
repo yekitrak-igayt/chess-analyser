@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Chess Analyser settings</title>
+<link rel="stylesheet" href="ui.css"></head>
+<body>
+  <main>
+    <h1>Chess Analyser</h1>
+    <p>The button opens a Lichess analysis board after you finish a Chess.com game.</p>
+    <form id="form">
+      <label for="token">Lichess API token</label>
+      <input id="token" type="password" autocomplete="off" placeholder="Optional token">
+      <p class="hint">Add a <a href="https://lichess.org/account/oauth/token" target="_blank" rel="noopener">Lichess API token</a> to request server analysis automatically. Without one, the board opens for local analysis.</p>
+      <button type="submit">Save</button>
+      <p id="status" role="status"></p>
+    </form>
+    <p class="hint">The token stays in browser extension storage and is sent to Lichess when you import. Keep it private.</p>
+  </main>
+  <script src="platform.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
